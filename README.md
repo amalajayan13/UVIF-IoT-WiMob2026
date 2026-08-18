@@ -14,6 +14,3 @@ The dataset is not redistributed in this repository. Users should download it fr
 
 ## Outputs
 Generated outputs are saved under `outputs/`, including CSV/LaTeX tables, PDF/PNG figures, trained model artifacts, logs, and cyberforensics-supportive triage files such as event ledgers, uncertainty-ranked events, false positives, false negatives, and device/attack summaries.
-
-## Archived Release
-Zenodo: 
